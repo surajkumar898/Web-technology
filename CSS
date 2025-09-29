@@ -1,0 +1,6 @@
+box-sizing = border-box, It tells the web browser makes the element’s width and height include padding and border.
+display: grid; it arrange the child elements into rows and columns
+grid-template-column= it defines how wide each column 
+grid-template-row= it defines  how tall each row
+% is used for to change the flexible grids, and elements that should adjust with the parent container or screen size.”
+px is used for fixed elements like borders, icons, and precise spacing.
