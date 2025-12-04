@@ -1,0 +1,25 @@
+Form tag is used to collect the user input data and send it to the server. 
+Form tag is contain two attributes one is action and another one is method 
+action attribute is used to create url and server address for user form data.
+method attribute has two value get and post. Post is used to send the request to the server 
+label tag is used to describing the input field.
+input tag is used to take user input 
+It allow the user interaction in form event like checkbox, radio button.
+input tag has the three main attribute are type, id, placeholder
+type attribute is used to   give the input content like email, password, number, text.
+id is used to  target the element in css by the reference name  of label for
+ placeholder is used give suggestion for giving input values if field is empty.
+
+ <form action="log3" method="post">
+        <label for="Fname">First Name</label>
+        <input type="text" id="fname" placeholder="Enter your first name">
+        <label for="Sname">Second Name</label>
+        <input type="text" id="Sname" placeholder="Enter your second name">
+        <label for="pass"> Insta Password</label>
+        <input type="password" id="pass" placeholder="Enter a your insta password">
+        <label for="mailid">email Address</label>
+        <input type="email" id="mailid" placeholder="Enter your emailid">
+        <label for="num">phone number</label>
+        <input type="number" id="num" placeholder="Enter your phone number">
+
+    </form>
