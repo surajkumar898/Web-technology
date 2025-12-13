@@ -1,0 +1,18 @@
+It is used to unpacked the elements or properties of array or properties of array or object
+It is used to copy the array 
+copy the object
+merge the array
+merge the object
+In fuction it is used as an argument
+
+value copy :
+if we copy  directly primitive data type it is value copy it will afffect any other variable.
+
+Reference copy
+if we copy directly  non primitive data types  it will copy this reference address . an if we do changes in one object it will affect all this refered object.
+
+Shallow copy 
+here first level properties will be copied but nested object properties will be refered. if we do changes in first level properties it will not affect any other object. but if we  do changes in nested object.
+it will affect other object
+1.Spread opeartor
+2. object.assign()
